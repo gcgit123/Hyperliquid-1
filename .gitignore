@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+
+# Data and credentials never go in the repo
+data/
+*.parquet
+*.db
+*.csv
+aws_credentials.json
+*.pem
+.env
+
+# Working copies
+*_old.py

@@ -1,0 +1,10 @@
+# Tested with Python 3.12 and the versions in the comments
+pandas>=2.2          # 2.2.2
+numpy>=1.26          # 1.26.4
+matplotlib>=3.9      # 3.9.2
+statsmodels>=0.14    # 0.14.2 (Part 1 volume trend tests)
+pyarrow>=16          # 16.1.0 (reading the parquet data)
+requests>=2.31       # only for add_btc_volume.py
+jupyterlab>=4        # or any Jupyter front end that can open .ipynb
+ipykernel>=6
+nbformat>=5.10       # only for editing notebooks from scripts
